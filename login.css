@@ -1,0 +1,95 @@
+/* 🌈 BACKGROUND */
+.login-bg {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background:  #93c5fd;
+  animation: bgMove 8s infinite alternate;
+}
+
+@keyframes bgMove {
+  from { background-position: left; }
+  to { background-position: right; }
+}
+
+/* 💳 LOGIN CARD */
+.login-card {
+  background: white;
+  width: 380px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 25px 40px rgba(0,0,0,0.2);
+  animation: slideIn 0.8s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 🔐 TITLE */
+.login-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 800;
+  color: #7c3aed;
+  margin-bottom: 20px;
+}
+
+/* 🧾 FORM */
+.login-card label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  margin-bottom: 18px;
+  transition: 0.3s;
+}
+
+.login-card input:focus {
+  outline: none;
+  border-color: #a855f7;
+  box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.3);
+}
+
+/* 🔘 BUTTON */
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  background: pink;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/*.login-card button:hover {
+  box-shadow: 0 15px 25px rgba(236,72,153,0.5);
+}
+
+.login-card button:active {
+  transform: scale(0.95);
+} */
+/* ℹ️ NOTE */
+.login-note {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+  color: #6b7280;
+}
